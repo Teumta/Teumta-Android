@@ -2,7 +2,7 @@
 
 1호선에서 **도착해야 하는 시각**을 정하면, 늦어도 몇 시 열차를 타야 하는지와 가는 길에 들를 역에서 얼마나 머물 수 있는지를 거꾸로 계산해 주는 안드로이드 앱이다.
 
-- 버전 0.3.1 (versionCode 4), Google Play 비공개 테스트 중
+- 버전 0.3.2 (versionCode 5), Google Play 정식 출시
 - 서버: [Teumta-Server](https://github.com/Teumta/Teumta-Server) · [개인정보처리방침](https://teumta.github.io/Teumta-Server/privacy.html) · [계정 삭제 안내](https://teumta.github.io/Teumta-Server/delete-account.html)
 
 ## 무엇을 하나
@@ -84,7 +84,7 @@ adb reverse tcp:8080 tcp:8080
 ./gradlew testDebugUnitTest
 ```
 
-단위 테스트 129개(v0.3.1). 역산·갈아타기 계산, 시간표 파싱, 서버 실패 시 앱 안 시간표로 바꾸기, 토큰 자동 갱신(MockWebServer), 실시간 응답 처리, 입력 규칙을 확인한다.
+단위 테스트 129개(v0.3.2). 역산·갈아타기 계산, 시간표 파싱, 서버 실패 시 앱 안 시간표로 바꾸기, 토큰 자동 갱신(MockWebServer), 실시간 응답 처리, 입력 규칙을 확인한다.
 
 ## release 빌드
 
@@ -112,6 +112,7 @@ keyPassword=<비밀번호>
 | v0.2.0 | Hilt, 마지막 입력 기억, 큰 글꼴 대응, R8 크래시 수정 |
 | v0.3.0 | 1호선 102개 역, 갈아타기, 서버 시간표, 로그인·자주 쓰는 두 역, 원래 기획 디자인 |
 | v0.3.1 | 동선 속 실시간 열차, 회원가입 비밀번호 확인, 앱 안 업데이트 안내 |
+| v0.3.2 | 첫 정식 출시. 개인정보 안내 문구를 새로 설치한 사람에게도 맞게 바꿈 |
 
 ## 작업 규칙
 
